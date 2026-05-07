@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Ayush</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes softPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 20px rgba(167, 139, 250, 0.4);
+      }
+
+      50% {
+        box-shadow: 0 0 30px rgba(167, 139, 250, 0.7);
+      }
+    }
+
+    ::selection {
+      background: rgba(167, 139, 250, 0.3);
+    }
+  </style>
+</head>
+
+<body
+  style="margin:0; font-family: 'Inter', 'Segoe UI', Arial, sans-serif; background: #0f0f1a; color: #f1f5f9; text-align:center; overflow-x: hidden;">
+
+  <div
+    style="background: rgba(22, 18, 40, 0.85); backdrop-filter: blur(10px); color: white; padding: 30px; border-bottom: 1px solid rgba(167,139,250,0.15); box-shadow: 0 4px 20px rgba(0,0,0,0.4);">
+    <h1 style="margin: 0; font-size: 2.5rem; letter-spacing: 1px; font-weight: 700;">My Portfolio</h1>
+    <h3 style="font-weight: 300; color: #a0a0b8; margin-top: 6px;">Computer Science Student</h3>
+  </div>
+
+  <br><br>
+
+  <div style="padding: 20px; animation: fadeUp 0.6s ease both;">
+    <img src="profile.png" height="120" width="120"
+      onmouseover="this.style.transform='scale(1.1) rotate(5deg)'" onmouseout="this.style.transform='scale(1)'"
+      style="border-radius: 50%; border: 3px solid #a78bfa; animation: softPulse 3s ease-in-out infinite; transition: 0.3s ease; cursor: pointer;">
+
+    <h2
+      style="font-size: 2.2rem; margin-top: 15px; background: linear-gradient(135deg, #a78bfa, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700;">
+      I'm Ayush</h2>
+    <p style="color: #a0a0b8; font-size: 1.1rem;">Specializing in Data Science</p>
+  </div>
+
+  <div style="
+    background: rgba(255, 255, 255, 0.04); 
+    backdrop-filter: blur(12px); 
+    border: 1px solid rgba(167, 139, 250, 0.12); 
+    border-radius: 20px; 
+    width: 80%; 
+    max-width: 500px; 
+    margin: 20px auto; 
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    transition: 0.4s ease;
+    animation: fadeUp 0.7s ease both;"
+    onmouseover="this.style.transform='translateY(-10px)'; this.style.background='rgba(255, 255, 255, 0.07)';"
+    onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255, 255, 255, 0.04)';">
+
+    <h2 style="margin-top: 0; color: #a78bfa; font-weight: 600;">My Skills</h2>
+    <div style="display: inline-block; text-align: left; width: 100%;">
+      <div
+        style="padding: 12px; margin: 8px 0; background: rgba(167, 139, 250, 0.08); border-radius: 12px; border-left: 3px solid rgba(167,139,250,0.4); transition: 0.3s;"
+        onmouseover="this.style.paddingLeft='25px'; this.style.borderLeftColor='#a78bfa'"
+        onmouseout="this.style.paddingLeft='12px'; this.style.borderLeftColor='rgba(167,139,250,0.4)'">✔ HTML & CSS
+      </div>
+      <div
+        style="padding: 12px; margin: 8px 0; background: rgba(167, 139, 250, 0.08); border-radius: 12px; border-left: 3px solid rgba(167,139,250,0.4); transition: 0.3s;"
+        onmouseover="this.style.paddingLeft='25px'; this.style.borderLeftColor='#a78bfa'"
+        onmouseout="this.style.paddingLeft='12px'; this.style.borderLeftColor='rgba(167,139,250,0.4)'">✔ Python (Data
+        Science)</div>
+      <div
+        style="padding: 12px; margin: 8px 0; background: rgba(167, 139, 250, 0.08); border-radius: 12px; border-left: 3px solid rgba(167,139,250,0.4); transition: 0.3s;"
+        onmouseover="this.style.paddingLeft='25px'; this.style.borderLeftColor='#a78bfa'"
+        onmouseout="this.style.paddingLeft='12px'; this.style.borderLeftColor='rgba(167,139,250,0.4)'">✔ SQL Databases
+      </div>
+    </div>
+  </div>
+
+  <div style="
+    background: rgba(255, 255, 255, 0.04); 
+    backdrop-filter: blur(12px); 
+    border: 1px solid rgba(167, 139, 250, 0.12); 
+    border-radius: 20px; 
+    width: 80%; 
+    max-width: 500px; 
+    margin: 40px auto; 
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    transition: 0.4s ease;
+    animation: fadeUp 0.8s ease both;" onmouseover="this.style.transform='scale(1.02)';"
+    onmouseout="this.style.transform='scale(1)';">
+
+    <h2 style="margin-top: 0; color: #a78bfa; font-weight: 600;">My Projects</h2>
+    <ul style="list-style: none; padding: 0; text-align: left;">
+      <li
+        style="margin-bottom: 15px; border-left: 3px solid #a78bfa; padding: 12px; background: rgba(167,139,250,0.04); border-radius: 0 10px 10px 0; transition: 0.3s;"
+        onmouseover="this.style.background='rgba(167,139,250,0.1)'"
+        onmouseout="this.style.background='rgba(167,139,250,0.04)'">
+        <strong>Simple Calculator</strong>
+      </li>
+      <li
+        style="margin-bottom: 15px; border-left: 3px solid #a78bfa; padding: 12px; background: rgba(167,139,250,0.04); border-radius: 0 10px 10px 0; transition: 0.3s;"
+        onmouseover="this.style.background='rgba(167,139,250,0.1)'"
+        onmouseout="this.style.background='rgba(167,139,250,0.04)'">
+        <strong>Student Result Program</strong>
+      </li>
+      <li
+        style="border-left: 3px solid #a78bfa; padding: 12px; background: rgba(167,139,250,0.04); border-radius: 0 10px 10px 0; transition: 0.3s;"
+        onmouseover="this.style.background='rgba(167,139,250,0.1)'"
+        onmouseout="this.style.background='rgba(167,139,250,0.04)'">
+        <strong>Personal Portfolio</strong>
+      </li>
+    </ul>
+  </div>
+
+  <div style="margin: 40px 0; animation: fadeUp 0.9s ease both;">
+    <p style="color: #a0a0b8;">Email: <span style="color: #c084fc; font-weight: 500;">ayushmandalkar14@gmail.com</span>
+    </p>
+    <a href="page2.html" style="text-decoration: none;">
+      <button onmouseover="this.style.transform='scale(1.08)'; this.style.boxShadow='0 0 30px rgba(167, 139, 250, 0.5)'"
+        onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(167, 139, 250, 0.25)'" style="
+        background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+        color: white;
+        padding: 15px 45px;
+        border: none;
+        border-radius: 50px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: 'Inter', sans-serif;
+        font-size: 1.1rem;
+        box-shadow: 0 4px 15px rgba(167, 139, 250, 0.25);
+        transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
+        Go to Next Page →
+      </button>
+    </a>
+  </div>
+
+  <div
+    style="background: rgba(12, 10, 24, 0.9); padding: 25px; border-top: 1px solid rgba(167,139,250,0.08); color: #64748b;">
+    <p style="margin: 0;">❤</p>
+  </div>
+
+</body>
+
+</html>
